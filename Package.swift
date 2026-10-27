@@ -1,10 +1,10 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.5
 import PackageDescription
 
 let package = Package(
     name: "AMRAdapterOgury",
     platforms: [
-        .iOS(.v12)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.85"),
-        .package(url: "https://github.com/ogury/ogury-sdk-spm.git", .exact("5.2.3"))
+        .package(url: "https://github.com/ogury/ogury-sdk-spm.git", .exact("5.3.1"))
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterOguryLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-OGURY/releases/download/5.2.3/AMRAdapterOgury.xcframework.zip",
-            checksum: "4fa825368911b484b4af4a441f9741f30b37e160a679e965a0caa7afa2e85c8f"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-OGURY/releases/download/5.3.1/AMRAdapterOgury.xcframework.zip",
+            checksum: "1c3c42dd881258900f0bffd88a9c12c6dfa6e979287d73ccfa18fdf03097fdcc"
         )
     ]
 )
