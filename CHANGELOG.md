@@ -3,6 +3,10 @@
 Changelog for AMRAdapterOgury. 
 OgurySdk [changelog](https://ogury-ltd.gitbook.io/release-notes/ios/ogury-sdk)
 
+## [5.4.0] - 2026-12-01
+### Updated
+- Official release for OgurySdk 5.4.0
+
 ## [5.3.1] - 2026-10-27
 ### Updated
 - Official release for OgurySdk 5.3.1

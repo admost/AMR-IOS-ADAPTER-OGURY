@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.85"),
-        .package(url: "https://github.com/ogury/ogury-sdk-spm.git", .exact("5.3.1"))
+        .package(url: "https://github.com/ogury/ogury-sdk-spm.git", .exact("5.4.0"))
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterOguryLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-OGURY/releases/download/5.3.1/AMRAdapterOgury.xcframework.zip",
-            checksum: "1c3c42dd881258900f0bffd88a9c12c6dfa6e979287d73ccfa18fdf03097fdcc"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-OGURY/releases/download/5.4.0/AMRAdapterOgury.xcframework.zip",
+            checksum: "09faaa26ae66a471e31c21df7a8f958a913f6b2f0ebaf26a9fecae11ac0c3844"
         )
     ]
 )
